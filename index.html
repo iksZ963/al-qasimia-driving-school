@@ -1849,7 +1849,8 @@
 
         // Animated Counter
         function animateCounter(element) {
-            const target = parseInt(element.dataset.count);
+            const target = parseFloat(element.dataset.count);
+            const isDecimal = target % 1 !== 0;
             const duration = 2000;
             const step = target / (duration / 16);
             let current = 0;
@@ -1857,10 +1858,20 @@
             const timer = setInterval(() => {
                 current += step;
                 if (current >= target) {
-                    element.textContent = target >= 1000 ? target.toLocaleString() + '+' : target;
+                    if (target >= 1000) {
+                        element.textContent = target.toLocaleString() + '+';
+                    } else if (isDecimal) {
+                        element.textContent = target.toFixed(1);
+                    } else {
+                        element.textContent = target;
+                    }
                     clearInterval(timer);
                 } else {
-                    element.textContent = Math.floor(current).toLocaleString();
+                    if (isDecimal) {
+                        element.textContent = current.toFixed(1);
+                    } else {
+                        element.textContent = Math.floor(current).toLocaleString();
+                    }
                 }
             }, 16);
         }

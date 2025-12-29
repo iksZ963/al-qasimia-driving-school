@@ -1,0 +1,1946 @@
+<!DOCTYPE html>
+<!--
+╔══════════════════════════════════════════════════════════════════════════════╗
+║  DEVELOPER SIGNATURE & COPYRIGHT NOTICE                                      ║
+║  ═══════════════════════════════════════════════════════════════════════     ║
+║  Website Developed by: K. Md Ziaul Huda                                      ║
+║  Portfolio: https://kmziaulhuda.vercel.app                                   ║
+║  Development Date: December 2024                                             ║
+║  Digital Signature: KMZH-QDS-2024-SHA256                                     ║
+║  Verification Hash: 7b3c2fd515585f5144bd30ddc9764e0c                         ║
+║  ═══════════════════════════════════════════════════════════════════════     ║
+║  © 2024 K. Md Ziaul Huda. All rights reserved.                               ║
+║  This website design and code is the intellectual property of the developer. ║
+║  Unauthorized copying, modification, or distribution is strictly prohibited. ║
+║  Contact: https://kmziaulhuda.vercel.app for licensing inquiries.            ║
+╚══════════════════════════════════════════════════════════════════════════════╝
+-->
+<html lang="en" data-developer="K. Md Ziaul Huda" data-dev-portfolio="https://kmziaulhuda.vercel.app" data-copyright="2024">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Al Qasimia Driving School | Best Driving School in Sharjah Since 1978</title>
+
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Get your UAE driving license for just AED 4,838 with Al Qasimia Driving School Sharjah. 46+ years experience, 70,000+ students trained, free pick & drop. Call now!">
+    <meta name="keywords" content="driving school sharjah, al qasimia driving school, uae driving license, driving lessons sharjah, best driving school uae">
+
+    <!-- Developer & Copyright Information -->
+    <meta name="developer" content="K. Md Ziaul Huda">
+    <meta name="developer-portfolio" content="https://kmziaulhuda.vercel.app">
+    <meta name="copyright" content="© 2024 K. Md Ziaul Huda">
+    <meta name="design-signature" content="KMZH-QDS-2024">
+
+    <!-- Open Graph Tags -->
+    <meta property="og:title" content="Al Qasimia Driving School | Sharjah's Most Experienced">
+    <meta property="og:description" content="Get your UAE driving license for AED 4,838. 46+ years, 70,000+ students, free pick & drop.">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="logo.png">
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/png" href="logo.png">
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        /* ==================== CSS RESET & BASE ==================== */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            /* Primary Brand Colors */
+            --primary-green: #00C853;
+            --primary-dark: #00A844;
+            --black: #1A1A1A;
+            --white: #FFFFFF;
+
+            /* Supporting Colors */
+            --gray-dark: #374151;
+            --gray-medium: #6B7280;
+            --gray-light: #F3F4F6;
+            --yellow: #FFD700;
+            --yellow-car: #F5B800;
+            --success: #10B981;
+            --whatsapp: #25D366;
+
+            /* Spacing */
+            --section-padding: 80px 0;
+            --container-padding: 0 20px;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            color: var(--black);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Outfit', sans-serif;
+            font-weight: 700;
+            line-height: 1.2;
+        }
+
+        img {
+            max-width: 100%;
+            height: auto;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        /* ==================== UTILITY CLASSES ==================== */
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: var(--container-padding);
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 14px 32px;
+            border-radius: 8px;
+            font-weight: 600;
+            font-size: 16px;
+            transition: all 0.3s ease;
+            cursor: pointer;
+            border: none;
+            text-align: center;
+        }
+
+        .btn-primary {
+            background: var(--primary-green);
+            color: var(--white);
+        }
+
+        .btn-primary:hover {
+            background: var(--primary-dark);
+            transform: translateY(-2px);
+            box-shadow: 0 10px 25px rgba(0, 200, 83, 0.3);
+        }
+
+        .btn-secondary {
+            background: transparent;
+            color: var(--black);
+            border: 2px solid var(--black);
+        }
+
+        .btn-secondary:hover {
+            background: var(--black);
+            color: var(--white);
+        }
+
+        .section-title {
+            font-size: 42px;
+            margin-bottom: 16px;
+            text-align: center;
+        }
+
+        .section-subtitle {
+            font-size: 18px;
+            color: var(--gray-medium);
+            text-align: center;
+            max-width: 600px;
+            margin: 0 auto 50px;
+        }
+
+        /* ==================== HEADER ==================== */
+        header {
+            position: fixed;
+            top: 0;
+            left: 0;
+            right: 0;
+            background: var(--white);
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+            z-index: 1000;
+            transition: all 0.3s ease;
+        }
+
+        .header-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 15px 20px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .logo-container {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+        }
+
+        .zigzag-icon svg {
+            width: 50px;
+            height: 35px;
+        }
+
+        .logo-text {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .logo-en, .logo-ar {
+            display: flex;
+            flex-direction: column;
+        }
+
+        .logo-name {
+            font-family: 'Outfit', sans-serif;
+            font-size: 20px;
+            font-weight: 800;
+            color: var(--black);
+            letter-spacing: 1px;
+        }
+
+        .logo-subtitle {
+            font-family: 'Outfit', sans-serif;
+            font-size: 10px;
+            font-weight: 500;
+            color: var(--primary-green);
+            letter-spacing: 2px;
+            text-transform: uppercase;
+        }
+
+        .logo-ar .logo-name {
+            font-size: 24px;
+            letter-spacing: 0;
+        }
+
+        .logo-ar .logo-subtitle {
+            font-size: 11px;
+            letter-spacing: 0;
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            gap: 30px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 30px;
+            list-style: none;
+        }
+
+        .nav-links a {
+            font-weight: 500;
+            transition: color 0.3s ease;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary-green);
+        }
+
+        .lang-toggle {
+            display: flex;
+            gap: 8px;
+            align-items: center;
+        }
+
+        .lang-btn {
+            background: transparent;
+            border: 2px solid var(--gray-light);
+            padding: 6px 12px;
+            border-radius: 6px;
+            cursor: pointer;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .lang-btn.active {
+            background: var(--primary-green);
+            color: var(--white);
+            border-color: var(--primary-green);
+        }
+
+        .mobile-menu-toggle {
+            display: none;
+            background: none;
+            border: none;
+            font-size: 24px;
+            cursor: pointer;
+        }
+
+        /* ==================== HERO SECTION ==================== */
+        #hero {
+            padding: 140px 0 80px;
+            background: linear-gradient(135deg, #f0fdf4 0%, #ffffff 100%);
+            position: relative;
+            overflow: hidden;
+        }
+
+        #hero::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 50%;
+            height: 100%;
+            background: url('car-front.png') no-repeat right center;
+            background-size: contain;
+            opacity: 0.1;
+            z-index: 0;
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: var(--white);
+            padding: 10px 20px;
+            border-radius: 50px;
+            margin-bottom: 30px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        .hero-badge i {
+            color: var(--yellow);
+        }
+
+        .hero-title {
+            font-size: 56px;
+            margin-bottom: 20px;
+            color: var(--black);
+        }
+
+        .hero-title .highlight {
+            color: var(--primary-green);
+        }
+
+        .hero-subtitle {
+            font-size: 22px;
+            color: var(--gray-dark);
+            margin-bottom: 30px;
+        }
+
+        .trust-badges {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 20px;
+            margin: 30px 0;
+        }
+
+        .trust-badge {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        .trust-badge i {
+            color: var(--primary-green);
+        }
+
+        .hero-cta {
+            display: flex;
+            gap: 15px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        /* ==================== STATS SECTION ==================== */
+        #stats {
+            padding: 60px 0;
+            background: var(--black);
+            color: var(--white);
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 40px;
+            text-align: center;
+        }
+
+        .stat-item {
+            padding: 20px;
+        }
+
+        .stat-number {
+            font-size: 48px;
+            font-weight: 800;
+            color: var(--primary-green);
+            margin-bottom: 10px;
+        }
+
+        .stat-label {
+            font-size: 16px;
+            color: var(--gray-light);
+        }
+
+        /* ==================== COURSES SECTION ==================== */
+        #courses {
+            padding: var(--section-padding);
+        }
+
+        .courses-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 30px;
+        }
+
+        .course-card {
+            background: var(--white);
+            border: 2px solid var(--gray-light);
+            border-radius: 12px;
+            padding: 30px;
+            transition: all 0.3s ease;
+            position: relative;
+        }
+
+        .course-card:hover {
+            border-color: var(--primary-green);
+            box-shadow: 0 10px 30px rgba(0, 200, 83, 0.1);
+            transform: translateY(-5px);
+        }
+
+        .course-badge {
+            position: absolute;
+            top: -12px;
+            right: 20px;
+            background: var(--yellow);
+            color: var(--black);
+            padding: 6px 16px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 700;
+        }
+
+        .course-icon {
+            width: 60px;
+            height: 60px;
+            background: var(--primary-green);
+            color: var(--white);
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 28px;
+            margin-bottom: 20px;
+        }
+
+        .course-title {
+            font-size: 24px;
+            margin-bottom: 12px;
+        }
+
+        .course-description {
+            color: var(--gray-medium);
+            margin-bottom: 20px;
+            font-size: 15px;
+        }
+
+        .course-link {
+            color: var(--primary-green);
+            font-weight: 600;
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .course-link:hover {
+            gap: 12px;
+        }
+
+        /* ==================== PRICING SECTION ==================== */
+        #pricing {
+            padding: var(--section-padding);
+            background: var(--gray-light);
+        }
+
+        .pricing-tabs {
+            display: flex;
+            justify-content: center;
+            gap: 15px;
+            margin-bottom: 40px;
+            flex-wrap: wrap;
+        }
+
+        .tab-btn {
+            background: var(--white);
+            border: 2px solid var(--gray-light);
+            padding: 12px 30px;
+            border-radius: 8px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+        }
+
+        .tab-btn.active {
+            background: var(--primary-green);
+            color: var(--white);
+            border-color: var(--primary-green);
+        }
+
+        .pricing-content {
+            display: none;
+        }
+
+        .pricing-content.active {
+            display: block;
+        }
+
+        .pricing-card {
+            background: var(--white);
+            border-radius: 12px;
+            padding: 40px;
+            max-width: 800px;
+            margin: 0 auto;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+        }
+
+        .pricing-header {
+            text-align: center;
+            margin-bottom: 30px;
+        }
+
+        .pricing-amount {
+            font-size: 48px;
+            font-weight: 800;
+            color: var(--primary-green);
+            margin: 20px 0;
+        }
+
+        .pricing-note {
+            background: #fef3c7;
+            padding: 15px;
+            border-radius: 8px;
+            margin-bottom: 30px;
+            border-left: 4px solid var(--yellow);
+            font-weight: 600;
+        }
+
+        .pricing-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-bottom: 30px;
+        }
+
+        .pricing-table th,
+        .pricing-table td {
+            padding: 15px;
+            text-align: left;
+            border-bottom: 1px solid var(--gray-light);
+        }
+
+        .pricing-table th {
+            background: var(--gray-light);
+            font-weight: 700;
+        }
+
+        .pricing-table tr:last-child td {
+            font-weight: 700;
+            font-size: 18px;
+            color: var(--primary-green);
+        }
+
+        .pricing-footer {
+            text-align: center;
+        }
+
+        /* ==================== WHY CHOOSE US ==================== */
+        #why-us {
+            padding: var(--section-padding);
+        }
+
+        .features-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+        }
+
+        .feature-card {
+            text-align: center;
+            padding: 30px;
+            border-radius: 12px;
+            background: var(--white);
+            border: 2px solid var(--gray-light);
+            transition: all 0.3s ease;
+        }
+
+        .feature-card:hover {
+            border-color: var(--primary-green);
+            box-shadow: 0 10px 30px rgba(0, 200, 83, 0.1);
+        }
+
+        .feature-icon {
+            width: 80px;
+            height: 80px;
+            background: linear-gradient(135deg, var(--primary-green), var(--primary-dark));
+            color: var(--white);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 36px;
+            margin: 0 auto 20px;
+        }
+
+        .feature-title {
+            font-size: 22px;
+            margin-bottom: 12px;
+        }
+
+        .feature-description {
+            color: var(--gray-medium);
+            font-size: 15px;
+        }
+
+        /* ==================== FLEET GALLERY ==================== */
+        #fleet {
+            padding: var(--section-padding);
+            background: var(--gray-light);
+        }
+
+        .fleet-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-top: 40px;
+        }
+
+        .fleet-item {
+            border-radius: 12px;
+            overflow: hidden;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s ease;
+        }
+
+        .fleet-item:hover {
+            transform: scale(1.05);
+        }
+
+        .fleet-item img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+        }
+
+        .fleet-caption {
+            text-align: center;
+            margin-top: 30px;
+            font-size: 18px;
+            color: var(--gray-dark);
+            max-width: 700px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        /* ==================== TESTIMONIALS ==================== */
+        #testimonials {
+            padding: var(--section-padding);
+        }
+
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .testimonial-card {
+            background: var(--white);
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+            position: relative;
+        }
+
+        .testimonial-stars {
+            color: var(--yellow);
+            font-size: 20px;
+            margin-bottom: 15px;
+        }
+
+        .testimonial-text {
+            font-style: italic;
+            color: var(--gray-dark);
+            margin-bottom: 20px;
+            line-height: 1.8;
+        }
+
+        .testimonial-author {
+            font-weight: 700;
+            color: var(--black);
+        }
+
+        .google-badge {
+            text-align: center;
+            margin-top: 40px;
+            padding: 20px;
+            background: var(--gray-light);
+            border-radius: 12px;
+            display: inline-block;
+            margin-left: 50%;
+            transform: translateX(-50%);
+        }
+
+        .google-badge-text {
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--black);
+        }
+
+        .google-rating {
+            font-size: 32px;
+            color: var(--yellow);
+            margin: 10px 0;
+        }
+
+        /* ==================== CONTACT SECTION ==================== */
+        #contact {
+            padding: var(--section-padding);
+            background: var(--gray-light);
+        }
+
+        .contact-wrapper {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 40px;
+            margin-top: 40px;
+        }
+
+        .contact-form {
+            background: var(--white);
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            font-weight: 600;
+            color: var(--black);
+        }
+
+        .form-group input,
+        .form-group select,
+        .form-group textarea {
+            width: 100%;
+            padding: 12px 16px;
+            border: 2px solid var(--gray-light);
+            border-radius: 8px;
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            font-size: 15px;
+            transition: border-color 0.3s ease;
+        }
+
+        .form-group input:focus,
+        .form-group select:focus,
+        .form-group textarea:focus {
+            outline: none;
+            border-color: var(--primary-green);
+        }
+
+        .form-group textarea {
+            resize: vertical;
+            min-height: 100px;
+        }
+
+        .contact-info {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .info-card {
+            background: var(--white);
+            padding: 25px;
+            border-radius: 12px;
+            display: flex;
+            align-items: start;
+            gap: 15px;
+            box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+        }
+
+        .info-icon {
+            width: 50px;
+            height: 50px;
+            background: var(--primary-green);
+            color: var(--white);
+            border-radius: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 22px;
+            flex-shrink: 0;
+        }
+
+        .info-content h3 {
+            font-size: 18px;
+            margin-bottom: 8px;
+        }
+
+        .info-content p {
+            color: var(--gray-medium);
+            font-size: 15px;
+        }
+
+        .info-content a {
+            color: var(--primary-green);
+            font-weight: 600;
+        }
+
+        .hours-list {
+            list-style: none;
+            margin-top: 10px;
+        }
+
+        .hours-list li {
+            padding: 5px 0;
+            font-size: 14px;
+        }
+
+        .map-container {
+            margin-top: 20px;
+            border-radius: 12px;
+            overflow: hidden;
+            height: 300px;
+        }
+
+        .map-container iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        .success-message {
+            display: none;
+            background: var(--success);
+            color: var(--white);
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 20px;
+            text-align: center;
+            font-weight: 600;
+        }
+
+        /* ==================== FOOTER ==================== */
+        footer {
+            background: var(--black);
+            color: var(--white);
+            padding: 60px 0 20px;
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-section h3 {
+            font-size: 20px;
+            margin-bottom: 20px;
+            color: var(--primary-green);
+        }
+
+        .footer-links {
+            list-style: none;
+        }
+
+        .footer-links li {
+            margin-bottom: 12px;
+        }
+
+        .footer-links a {
+            color: var(--gray-light);
+            transition: color 0.3s ease;
+        }
+
+        .footer-links a:hover {
+            color: var(--primary-green);
+        }
+
+        .footer-bottom {
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            padding-top: 30px;
+            text-align: center;
+        }
+
+        .footer-bottom p {
+            color: var(--gray-light);
+            font-size: 14px;
+            margin-bottom: 10px;
+        }
+
+        .footer-tagline {
+            font-size: 13px;
+            color: var(--gray-medium);
+            font-style: italic;
+        }
+
+        /* ==================== FLOATING WHATSAPP BUTTON ==================== */
+        .whatsapp-float {
+            position: fixed;
+            bottom: 30px;
+            right: 30px;
+            width: 60px;
+            height: 60px;
+            background: var(--whatsapp);
+            color: var(--white);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 32px;
+            box-shadow: 0 5px 20px rgba(37, 211, 102, 0.5);
+            z-index: 999;
+            cursor: pointer;
+            animation: pulse 2s infinite;
+        }
+
+        .whatsapp-float:hover {
+            transform: scale(1.1);
+        }
+
+        .whatsapp-tooltip {
+            position: absolute;
+            right: 70px;
+            background: var(--black);
+            color: var(--white);
+            padding: 8px 15px;
+            border-radius: 6px;
+            white-space: nowrap;
+            opacity: 0;
+            pointer-events: none;
+            transition: opacity 0.3s ease;
+        }
+
+        .whatsapp-float:hover .whatsapp-tooltip {
+            opacity: 1;
+        }
+
+        @keyframes pulse {
+            0%, 100% {
+                box-shadow: 0 5px 20px rgba(37, 211, 102, 0.5);
+            }
+            50% {
+                box-shadow: 0 5px 30px rgba(37, 211, 102, 0.8);
+            }
+        }
+
+        /* ==================== RESPONSIVE DESIGN ==================== */
+        @media (max-width: 768px) {
+            .mobile-menu-toggle {
+                display: block;
+            }
+
+            nav {
+                position: fixed;
+                top: 70px;
+                left: -100%;
+                width: 100%;
+                height: calc(100vh - 70px);
+                background: var(--white);
+                flex-direction: column;
+                padding: 40px 20px;
+                transition: left 0.3s ease;
+                box-shadow: 0 5px 20px rgba(0, 0, 0, 0.1);
+            }
+
+            nav.active {
+                left: 0;
+            }
+
+            .nav-links {
+                flex-direction: column;
+                width: 100%;
+                gap: 20px;
+            }
+
+            .nav-links li {
+                width: 100%;
+                text-align: center;
+            }
+
+            .hero-title {
+                font-size: 36px;
+            }
+
+            .hero-subtitle {
+                font-size: 18px;
+            }
+
+            .section-title {
+                font-size: 32px;
+            }
+
+            .contact-wrapper {
+                grid-template-columns: 1fr;
+            }
+
+            .footer-content {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-cta {
+                flex-direction: column;
+            }
+
+            .btn {
+                width: 100%;
+            }
+
+            .whatsapp-float {
+                bottom: 20px;
+                right: 20px;
+                width: 55px;
+                height: 55px;
+                font-size: 28px;
+            }
+        }
+
+        /* RTL Support */
+        [dir="rtl"] {
+            direction: rtl;
+        }
+
+        [dir="rtl"] .logo-container {
+            flex-direction: row-reverse;
+        }
+
+        [dir="rtl"] .nav-links {
+            flex-direction: row-reverse;
+        }
+
+        [dir="rtl"] .hero-cta {
+            flex-direction: row-reverse;
+        }
+
+        [dir="rtl"] .trust-badges {
+            flex-direction: row-reverse;
+        }
+
+        [dir="rtl"] .course-link {
+            flex-direction: row-reverse;
+        }
+
+        [dir="rtl"] .info-card {
+            flex-direction: row-reverse;
+        }
+
+        [dir="rtl"] .whatsapp-float {
+            left: 30px;
+            right: auto;
+        }
+
+        [dir="rtl"] .whatsapp-tooltip {
+            left: 70px;
+            right: auto;
+        }
+    </style>
+</head>
+<body>
+    <!-- ==================== HEADER ==================== -->
+    <header>
+        <div class="header-container">
+            <div class="logo-container">
+                <div class="zigzag-icon">
+                    <svg viewBox="0 0 60 40" fill="none">
+                        <path d="M0 8 L15 8 L20 0 L25 8 L30 0 L35 8 L40 0 L45 8 L60 8" stroke="#1A1A1A" stroke-width="3" fill="none"/>
+                        <path d="M0 20 L15 20 L20 12 L25 20 L30 12 L35 20 L40 12 L45 20 L60 20" stroke="#1A1A1A" stroke-width="3" fill="none"/>
+                        <path d="M0 32 L15 32 L20 24 L25 32 L30 24 L35 32 L40 24 L45 32 L60 32" stroke="#1A1A1A" stroke-width="3" fill="none"/>
+                    </svg>
+                </div>
+                <div class="logo-text">
+                    <div class="logo-en" data-lang="en">
+                        <span class="logo-name">AL QASIMIA</span>
+                        <span class="logo-subtitle">DRIVING SCHOOL</span>
+                    </div>
+                    <div class="logo-ar" data-lang="ar" style="display: none;">
+                        <span class="logo-name">القاسمية</span>
+                        <span class="logo-subtitle">مدرسة لتعليم قيادة السيارات</span>
+                    </div>
+                </div>
+            </div>
+
+            <button class="mobile-menu-toggle" onclick="toggleMobileMenu()">
+                <i class="fas fa-bars"></i>
+            </button>
+
+            <nav id="mainNav">
+                <ul class="nav-links">
+                    <li><a href="#hero" data-en="Home" data-ar="الرئيسية">Home</a></li>
+                    <li><a href="#courses" data-en="Courses" data-ar="الدورات">Courses</a></li>
+                    <li><a href="#pricing" data-en="Pricing" data-ar="الأسعار">Pricing</a></li>
+                    <li><a href="#why-us" data-en="About" data-ar="من نحن">About</a></li>
+                    <li><a href="#contact" data-en="Contact" data-ar="اتصل بنا">Contact</a></li>
+                </ul>
+
+                <div class="lang-toggle">
+                    <button class="lang-btn active" onclick="switchLanguage('en')">EN</button>
+                    <button class="lang-btn" onclick="switchLanguage('ar')">عربي</button>
+                </div>
+
+                <a href="https://wa.me/971509393599?text=Hi!%20I'm%20interested%20in%20getting%20my%20driving%20license%20from%20Al%20Qasimia%20Driving%20School.%20Please%20share%20more%20details." class="btn btn-primary" target="_blank">
+                    <span data-en="Book Free Consultation" data-ar="احجز استشارة مجانية">Book Free Consultation</span>
+                </a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ==================== HERO SECTION ==================== -->
+    <section id="hero">
+        <div class="container">
+            <div class="hero-content">
+                <div class="hero-badge">
+                    <i class="fas fa-star"></i>
+                    <span data-en="4.8 Rated on Google • 70,000+ Students Trained" data-ar="تقييم 4.8 على جوجل • تم تدريب أكثر من 70,000 طالب">4.8 Rated on Google • 70,000+ Students Trained</span>
+                </div>
+
+                <h1 class="hero-title">
+                    <span data-en="Get Your Driving License for Only" data-ar="احصل على رخصة القيادة مقابل">Get Your Driving License for Only</span>
+                    <span class="highlight">AED 4,838!</span>
+                </h1>
+
+                <p class="hero-subtitle" data-en="Sharjah's Most Experienced Driving School — Since 1978" data-ar="مدرسة القيادة الأكثر خبرة في الشارقة - منذ عام 1978">
+                    Sharjah's Most Experienced Driving School — Since 1978
+                </p>
+
+                <div class="trust-badges">
+                    <div class="trust-badge">
+                        <i class="fas fa-check-circle"></i>
+                        <span data-en="46 Years Experience" data-ar="46 عامًا من الخبرة">46 Years Experience</span>
+                    </div>
+                    <div class="trust-badge">
+                        <i class="fas fa-check-circle"></i>
+                        <span data-en="Free Pick & Drop" data-ar="توصيل مجاني">Free Pick & Drop</span>
+                    </div>
+                    <div class="trust-badge">
+                        <i class="fas fa-check-circle"></i>
+                        <span data-en="Flexible Timing" data-ar="مواعيد مرنة">Flexible Timing</span>
+                    </div>
+                    <div class="trust-badge">
+                        <i class="fas fa-check-circle"></i>
+                        <span data-en="Multilingual Training" data-ar="تدريب متعدد اللغات">Multilingual Training</span>
+                    </div>
+                </div>
+
+                <div class="hero-cta">
+                    <a href="https://wa.me/971509393599?text=Hi!%20I'm%20interested%20in%20getting%20my%20driving%20license%20from%20Al%20Qasimia%20Driving%20School.%20Please%20share%20more%20details." class="btn btn-primary" target="_blank">
+                        <i class="fab fa-whatsapp"></i>
+                        <span data-en="Start Learning Today" data-ar="ابدأ التعلم اليوم">Start Learning Today</span>
+                    </a>
+                    <a href="#pricing" class="btn btn-secondary">
+                        <span data-en="View Course Pricing" data-ar="عرض أسعار الدورات">View Course Pricing</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== STATS SECTION ==================== -->
+    <section id="stats">
+        <div class="container">
+            <div class="stats-grid">
+                <div class="stat-item">
+                    <div class="stat-number" data-count="46">0</div>
+                    <div class="stat-label" data-en="Years of Excellence" data-ar="سنوات من التميز">Years of Excellence</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-count="70000">0</div>
+                    <div class="stat-label" data-en="Students Trained" data-ar="طالب مدرب">Students Trained</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-count="4.8">0</div>
+                    <div class="stat-label" data-en="Google Rating" data-ar="تقييم جوجل">Google Rating</div>
+                </div>
+                <div class="stat-item">
+                    <div class="stat-number" data-count="30">0</div>
+                    <div class="stat-label" data-en="Expert Instructors" data-ar="مدربون خبراء">Expert Instructors</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== COURSES SECTION ==================== -->
+    <section id="courses">
+        <div class="container">
+            <h2 class="section-title" data-en="Our Driving Courses" data-ar="دوراتنا التدريبية">Our Driving Courses</h2>
+            <p class="section-subtitle" data-en="Comprehensive training programs designed for all skill levels and requirements" data-ar="برامج تدريب شاملة مصممة لجميع مستويات المهارة والمتطلبات">
+                Comprehensive training programs designed for all skill levels and requirements
+            </p>
+
+            <div class="courses-grid">
+                <div class="course-card">
+                    <span class="course-badge" data-en="Most Popular" data-ar="الأكثر شعبية">Most Popular</span>
+                    <div class="course-icon">
+                        <i class="fas fa-car"></i>
+                    </div>
+                    <h3 class="course-title" data-en="Beginner Course" data-ar="دورة المبتدئين">Beginner Course</h3>
+                    <p class="course-description" data-en="Complete 30-class training program for first-time drivers. Learn everything from parking to road confidence." data-ar="برنامج تدريبي كامل مكون من 30 حصة للسائقين لأول مرة. تعلم كل شيء من الركن إلى الثقة على الطريق.">
+                        Complete 30-class training program for first-time drivers. Learn everything from parking to road confidence.
+                    </p>
+                    <a href="#pricing" class="course-link">
+                        <span data-en="Learn More" data-ar="اعرف المزيد">Learn More</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <div class="course-card">
+                    <div class="course-icon">
+                        <i class="fas fa-exchange-alt"></i>
+                    </div>
+                    <h3 class="course-title" data-en="License Conversion" data-ar="تحويل الرخصة">License Conversion</h3>
+                    <p class="course-description" data-en="Convert your foreign driving license to UAE license. Quick 5-class program with assessment." data-ar="حول رخصة القيادة الأجنبية إلى رخصة الإمارات. برنامج سريع من 5 حصص مع تقييم.">
+                        Convert your foreign driving license to UAE license. Quick 5-class program with assessment.
+                    </p>
+                    <a href="#pricing" class="course-link">
+                        <span data-en="Learn More" data-ar="اعرف المزيد">Learn More</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <div class="course-card">
+                    <div class="course-icon">
+                        <i class="fas fa-flag"></i>
+                    </div>
+                    <h3 class="course-title" data-en="UAE Nationals Course" data-ar="دورة المواطنين الإماراتيين">UAE Nationals Course</h3>
+                    <p class="course-description" data-en="Special program for Emirati citizens with 10 classes at discounted rates." data-ar="برنامج خاص للمواطنين الإماراتيين مع 10 حصص بأسعار مخفضة.">
+                        Special program for Emirati citizens with 10 classes at discounted rates.
+                    </p>
+                    <a href="#pricing" class="course-link">
+                        <span data-en="Learn More" data-ar="اعرف المزيد">Learn More</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <div class="course-card">
+                    <div class="course-icon">
+                        <i class="fas fa-redo"></i>
+                    </div>
+                    <h3 class="course-title" data-en="Refresher Course" data-ar="دورة تنشيطية">Refresher Course</h3>
+                    <p class="course-description" data-en="Update and improve your driving skills with personalized instruction sessions." data-ar="حدّث وحسّن مهارات القيادة مع جلسات تعليم شخصية.">
+                        Update and improve your driving skills with personalized instruction sessions.
+                    </p>
+                    <a href="https://wa.me/971509393599?text=Hi!%20I'm%20interested%20in%20the%20Refresher%20Course.%20Please%20share%20details." class="course-link" target="_blank">
+                        <span data-en="Learn More" data-ar="اعرف المزيد">Learn More</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <div class="course-card">
+                    <div class="course-icon">
+                        <i class="fas fa-motorcycle"></i>
+                    </div>
+                    <h3 class="course-title" data-en="Motorcycle Course" data-ar="دورة الدراجات النارية">Motorcycle Course</h3>
+                    <p class="course-description" data-en="Professional two-wheeler training for motorcycle enthusiasts. Safety-focused instruction." data-ar="تدريب احترافي على العجلتين لعشاق الدراجات النارية. تعليم يركز على السلامة.">
+                        Professional two-wheeler training for motorcycle enthusiasts. Safety-focused instruction.
+                    </p>
+                    <a href="https://wa.me/971509393599?text=Hi!%20I'm%20interested%20in%20the%20Motorcycle%20Course.%20Please%20share%20details." class="course-link" target="_blank">
+                        <span data-en="Learn More" data-ar="اعرف المزيد">Learn More</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+
+                <div class="course-card">
+                    <div class="course-icon">
+                        <i class="fas fa-truck"></i>
+                    </div>
+                    <h3 class="course-title" data-en="Commercial Vehicles" data-ar="المركبات التجارية">Commercial Vehicles</h3>
+                    <p class="course-description" data-en="Training for trucks, buses, and heavy vehicles. Professional commercial license program." data-ar="تدريب على الشاحنات والحافلات والمركبات الثقيلة. برنامج رخصة تجارية احترافية.">
+                        Training for trucks, buses, and heavy vehicles. Professional commercial license program.
+                    </p>
+                    <a href="https://wa.me/971509393599?text=Hi!%20I'm%20interested%20in%20Commercial%20Vehicle%20training.%20Please%20share%20details." class="course-link" target="_blank">
+                        <span data-en="Learn More" data-ar="اعرف المزيد">Learn More</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== PRICING SECTION ==================== -->
+    <section id="pricing">
+        <div class="container">
+            <h2 class="section-title" data-en="Transparent Pricing" data-ar="أسعار شفافة">Transparent Pricing</h2>
+            <p class="section-subtitle" data-en="No hidden costs. Everything you need to know about our pricing." data-ar="لا توجد تكاليف خفية. كل ما تحتاج لمعرفته حول أسعارنا.">
+                No hidden costs. Everything you need to know about our pricing.
+            </p>
+
+            <div class="pricing-tabs">
+                <button class="tab-btn active" onclick="switchTab('beginners')">
+                    <span data-en="Beginners (30 Classes)" data-ar="المبتدئون (30 حصة)">Beginners (30 Classes)</span>
+                </button>
+                <button class="tab-btn" onclick="switchTab('license-holders')">
+                    <span data-en="License Holders" data-ar="حاملو الرخص">License Holders</span>
+                </button>
+                <button class="tab-btn" onclick="switchTab('uae-nationals')">
+                    <span data-en="UAE Nationals" data-ar="المواطنون الإماراتيون">UAE Nationals</span>
+                </button>
+            </div>
+
+            <div id="beginners" class="pricing-content active">
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3 data-en="Complete Beginner Package" data-ar="باقة المبتدئين الكاملة">Complete Beginner Package</h3>
+                        <div class="pricing-amount">AED 4,838</div>
+                        <p data-en="Total for 30 classes (45 minutes each)" data-ar="الإجمالي لـ 30 حصة (45 دقيقة لكل منها)">Total for 30 classes (45 minutes each)</p>
+                    </div>
+
+                    <div class="pricing-note">
+                        <i class="fas fa-info-circle"></i>
+                        <span data-en="No Hidden Costs! This is the complete price including RTA fees." data-ar="لا توجد تكاليف خفية! هذا هو السعر الكامل بما في ذلك رسوم RTA.">
+                            No Hidden Costs! This is the complete price including RTA fees.
+                        </span>
+                    </div>
+
+                    <table class="pricing-table">
+                        <thead>
+                            <tr>
+                                <th data-en="Stage" data-ar="المرحلة">Stage</th>
+                                <th data-en="Classes" data-ar="الحصص">Classes</th>
+                                <th data-en="Fee (AED)" data-ar="الرسوم (درهم)">Fee (AED)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td data-en="Parking Training" data-ar="تدريب الركن">Parking Training</td>
+                                <td>5</td>
+                                <td>420</td>
+                            </tr>
+                            <tr>
+                                <td data-en="Assessment (Road Training)" data-ar="التقييم (التدريب على الطريق)">Assessment (Road Training)</td>
+                                <td>15</td>
+                                <td>1,155</td>
+                            </tr>
+                            <tr>
+                                <td data-en="Final (Road Training)" data-ar="النهائي (التدريب على الطريق)">Final (Road Training)</td>
+                                <td>10</td>
+                                <td>840</td>
+                            </tr>
+                            <tr>
+                                <td data-en="RTA & Admin Fees" data-ar="رسوم RTA والإدارة">RTA & Admin Fees</td>
+                                <td>-</td>
+                                <td>~2,423</td>
+                            </tr>
+                            <tr>
+                                <td><strong data-en="Total" data-ar="الإجمالي">Total</strong></td>
+                                <td><strong>30</strong></td>
+                                <td><strong>4,838</strong></td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <div class="pricing-footer">
+                        <a href="https://wa.me/971509393599?text=Hi!%20I'm%20interested%20in%20the%20Beginner%20Course%20(AED%204,838).%20Please%20share%20more%20details." class="btn btn-primary" target="_blank">
+                            <i class="fab fa-whatsapp"></i>
+                            <span data-en="Get Started Today" data-ar="ابدأ اليوم">Get Started Today</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div id="license-holders" class="pricing-content">
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3 data-en="License Holders / Conversion" data-ar="حاملو الرخص / التحويل">License Holders / Conversion</h3>
+                        <p data-en="For those with existing driving licenses" data-ar="لمن لديهم رخص قيادة موجودة">For those with existing driving licenses</p>
+                    </div>
+
+                    <table class="pricing-table">
+                        <thead>
+                            <tr>
+                                <th data-en="Type" data-ar="النوع">Type</th>
+                                <th data-en="Classes" data-ar="الحصص">Classes</th>
+                                <th data-en="Fee (AED)" data-ar="الرسوم (درهم)">Fee (AED)</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td data-en="License Holders" data-ar="حاملو الرخص">License Holders</td>
+                                <td>5</td>
+                                <td>577.50</td>
+                            </tr>
+                            <tr>
+                                <td data-en="GCC License Conversion" data-ar="تحويل رخصة الخليج">GCC License Conversion</td>
+                                <td>5</td>
+                                <td>~850</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <div class="pricing-footer">
+                        <a href="https://wa.me/971509393599?text=Hi!%20I%20have%20an%20existing%20license%20and%20want%20to%20convert%20it.%20Please%20share%20details." class="btn btn-primary" target="_blank">
+                            <i class="fab fa-whatsapp"></i>
+                            <span data-en="Get Started Today" data-ar="ابدأ اليوم">Get Started Today</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div id="uae-nationals" class="pricing-content">
+                <div class="pricing-card">
+                    <div class="pricing-header">
+                        <h3 data-en="UAE Nationals Special Program" data-ar="البرنامج الخاص للمواطنين الإماراتيين">UAE Nationals Special Program</h3>
+                        <div class="pricing-amount">~AED 1,650</div>
+                        <p data-en="10 classes for Emirati citizens" data-ar="10 حصص للمواطنين الإماراتيين">10 classes for Emirati citizens</p>
+                    </div>
+
+                    <div class="pricing-note">
+                        <i class="fas fa-star"></i>
+                        <span data-en="Special discounted rates for UAE nationals with government support" data-ar="أسعار مخفضة خاصة للمواطنين الإماراتيين مع الدعم الحكومي">
+                            Special discounted rates for UAE nationals with government support
+                        </span>
+                    </div>
+
+                    <div class="pricing-footer">
+                        <a href="https://wa.me/971509393599?text=Hi!%20I'm%20a%20UAE%20national%20interested%20in%20the%20special%20program.%20Please%20share%20details." class="btn btn-primary" target="_blank">
+                            <i class="fab fa-whatsapp"></i>
+                            <span data-en="Get Started Today" data-ar="ابدأ اليوم">Get Started Today</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== WHY CHOOSE US ==================== -->
+    <section id="why-us">
+        <div class="container">
+            <h2 class="section-title" data-en="Why Choose Al Qasimia?" data-ar="لماذا تختار القاسمية؟">Why Choose Al Qasimia?</h2>
+            <p class="section-subtitle" data-en="Trusted by thousands of students across Sharjah for over 46 years" data-ar="موثوق به من قبل آلاف الطلاب في الشارقة لأكثر من 46 عامًا">
+                Trusted by thousands of students across Sharjah for over 46 years
+            </p>
+
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-hand-holding-usd"></i>
+                    </div>
+                    <h3 class="feature-title" data-en="Affordable & Transparent" data-ar="ميسور ومشفاف">Affordable & Transparent</h3>
+                    <p class="feature-description" data-en="Just AED 4,838 total with no hidden costs. Everything included from start to finish." data-ar="4,838 درهم فقط بدون تكاليف خفية. كل شيء مشمول من البداية إلى النهاية.">
+                        Just AED 4,838 total with no hidden costs. Everything included from start to finish.
+                    </p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shuttle-van"></i>
+                    </div>
+                    <h3 class="feature-title" data-en="Free Pick Up & Drop Off" data-ar="توصيل واستقبال مجاني">Free Pick Up & Drop Off</h3>
+                    <p class="feature-description" data-en="We collect you from home or work and drop you back. Convenient and hassle-free." data-ar="نجمعك من المنزل أو العمل ونعيدك. مريح وخالي من المتاعب.">
+                        We collect you from home or work and drop you back. Convenient and hassle-free.
+                    </p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-user-tie"></i>
+                    </div>
+                    <h3 class="feature-title" data-en="Expert Instructors" data-ar="مدربون خبراء">Expert Instructors</h3>
+                    <p class="feature-description" data-en="Friendly, certified, multilingual trainers with years of experience teaching new drivers." data-ar="مدربون ودودون ومعتمدون ومتعددو اللغات مع سنوات من الخبرة في تعليم السائقين الجدد.">
+                        Friendly, certified, multilingual trainers with years of experience teaching new drivers.
+                    </p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h3 class="feature-title" data-en="Flexible Class Timing" data-ar="مواعيد مرنة">Flexible Class Timing</h3>
+                    <p class="feature-description" data-en="Morning, evening, and weekend slots available. Night classes until 9 PM at no extra charge." data-ar="فترات صباحية ومسائية وعطلة نهاية الأسبوع متاحة. حصص ليلية حتى الساعة 9 مساءً بدون رسوم إضافية.">
+                        Morning, evening, and weekend slots available. Night classes until 9 PM at no extra charge.
+                    </p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-award"></i>
+                    </div>
+                    <h3 class="feature-title" data-en="46 Years of Trust" data-ar="46 عامًا من الثقة">46 Years of Trust</h3>
+                    <p class="feature-description" data-en="Established in 1978, we've been serving the community with excellence for nearly half a century." data-ar="تأسست في عام 1978، وقد خدمنا المجتمع بتميز لما يقرب من نصف قرن.">
+                        Established in 1978, we've been serving the community with excellence for nearly half a century.
+                    </p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-moon"></i>
+                    </div>
+                    <h3 class="feature-title" data-en="Night Classes Available" data-ar="حصص ليلية متاحة">Night Classes Available</h3>
+                    <p class="feature-description" data-en="Training available until 9 PM for those who work during the day. No additional charges." data-ar="التدريب متاح حتى الساعة 9 مساءً لمن يعملون خلال النهار. لا توجد رسوم إضافية.">
+                        Training available until 9 PM for those who work during the day. No additional charges.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FLEET GALLERY ==================== -->
+    <section id="fleet">
+        <div class="container">
+            <h2 class="section-title" data-en="Our Training Fleet" data-ar="أسطول التدريب">Our Training Fleet</h2>
+            <p class="section-subtitle" data-en="Well-maintained vehicles for your comfort and safety" data-ar="مركبات مجهزة بشكل جيد لراحتك وسلامتك">
+                Well-maintained vehicles for your comfort and safety
+            </p>
+
+            <div class="fleet-grid">
+                <div class="fleet-item">
+                    <img src="fleet.png" alt="Yellow Nissan fleet with instructors" loading="lazy">
+                </div>
+                <div class="fleet-item">
+                    <img src="car-side.png" alt="Yellow Nissan training car - side view" loading="lazy">
+                </div>
+                <div class="fleet-item">
+                    <img src="car-front.png" alt="Yellow Nissan training car - front view" loading="lazy">
+                </div>
+                <div class="fleet-item">
+                    <img src="car-rear.png" alt="Yellow Nissan training car - rear view" loading="lazy">
+                </div>
+            </div>
+
+            <p class="fleet-caption" data-en="Our well-maintained Nissan fleet ensures a safe and comfortable learning experience for all students." data-ar="يضمن أسطول نيسان المصون لدينا تجربة تعليمية آمنة ومريحة لجميع الطلاب.">
+                Our well-maintained Nissan fleet ensures a safe and comfortable learning experience for all students.
+            </p>
+        </div>
+    </section>
+
+    <!-- ==================== TESTIMONIALS ==================== -->
+    <section id="testimonials">
+        <div class="container">
+            <h2 class="section-title" data-en="What Our Students Say" data-ar="ماذا يقول طلابنا">What Our Students Say</h2>
+            <p class="section-subtitle" data-en="Real reviews from our satisfied students" data-ar="تقييمات حقيقية من طلابنا الراضين">
+                Real reviews from our satisfied students
+            </p>
+
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "Great learning experience with Mrs. Kalsoom Ahmed. She encouraged me to drive in different and busy areas to gain confidence in rush hours. Highly recommended!"
+                    </p>
+                    <p class="testimonial-author">— Rupali W.</p>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "My instructor was one of the best people I've met. Positive, patient, and helpful throughout my lessons. The jokes and laughs kept me motivated!"
+                    </p>
+                    <p class="testimonial-author">— Vinus P.</p>
+                </div>
+
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <p class="testimonial-text">
+                        "Passed my final test thanks to Abdul Kareem Latheef. His personality and teaching style made my journey to getting a license successful!"
+                    </p>
+                    <p class="testimonial-author">— Sayed Irfan</p>
+                </div>
+            </div>
+
+            <div class="google-badge">
+                <p class="google-badge-text" data-en="Rated on Google" data-ar="تم التقييم على جوجل">Rated on Google</p>
+                <div class="google-rating">
+                    <i class="fas fa-star"></i> 4.8
+                </div>
+                <p data-en="Based on 100+ reviews" data-ar="بناءً على أكثر من 100 تقييم">Based on 100+ reviews</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== CONTACT SECTION ==================== -->
+    <section id="contact">
+        <div class="container">
+            <h2 class="section-title" data-en="Get In Touch" data-ar="تواصل معنا">Get In Touch</h2>
+            <p class="section-subtitle" data-en="Ready to start your driving journey? Contact us today!" data-ar="هل أنت مستعد لبدء رحلة القيادة؟ اتصل بنا اليوم!">
+                Ready to start your driving journey? Contact us today!
+            </p>
+
+            <div class="contact-wrapper">
+                <div class="contact-form">
+                    <form id="contactForm" onsubmit="handleFormSubmit(event)">
+                        <div class="form-group">
+                            <label data-en="Full Name" data-ar="الاسم الكامل">Full Name</label>
+                            <input type="text" name="name" required placeholder="Enter your name">
+                        </div>
+
+                        <div class="form-group">
+                            <label data-en="Phone Number" data-ar="رقم الهاتف">Phone Number</label>
+                            <input type="tel" name="phone" required placeholder="+971 XX XXX XXXX">
+                        </div>
+
+                        <div class="form-group">
+                            <label data-en="Email Address" data-ar="عنوان البريد الإلكتروني">Email Address</label>
+                            <input type="email" name="email" required placeholder="your@email.com">
+                        </div>
+
+                        <div class="form-group">
+                            <label data-en="Course Interest" data-ar="الدورة المهتم بها">Course Interest</label>
+                            <select name="course" required>
+                                <option value="" data-en="Select a course" data-ar="اختر دورة">Select a course</option>
+                                <option value="beginner" data-en="Beginner Course" data-ar="دورة المبتدئين">Beginner Course</option>
+                                <option value="conversion" data-en="License Conversion" data-ar="تحويل الرخصة">License Conversion</option>
+                                <option value="uae-national" data-en="UAE Nationals" data-ar="المواطنون الإماراتيون">UAE Nationals</option>
+                                <option value="refresher" data-en="Refresher Course" data-ar="دورة تنشيطية">Refresher Course</option>
+                                <option value="motorcycle" data-en="Motorcycle Course" data-ar="دورة الدراجات النارية">Motorcycle Course</option>
+                                <option value="commercial" data-en="Commercial Vehicles" data-ar="المركبات التجارية">Commercial Vehicles</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label data-en="Message" data-ar="رسالة">Message</label>
+                            <textarea name="message" placeholder="Tell us about your requirements..."></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary" style="width: 100%;">
+                            <i class="fas fa-paper-plane"></i>
+                            <span data-en="Send Message" data-ar="إرسال الرسالة">Send Message</span>
+                        </button>
+
+                        <div class="success-message" id="successMessage">
+                            <i class="fas fa-check-circle"></i>
+                            <span data-en="Thank you! We'll contact you soon." data-ar="شكرًا! سنتصل بك قريبًا.">Thank you! We'll contact you soon.</span>
+                        </div>
+                    </form>
+                </div>
+
+                <div class="contact-info">
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-map-marker-alt"></i>
+                        </div>
+                        <div class="info-content">
+                            <h3 data-en="Visit Us" data-ar="قم بزيارتنا">Visit Us</h3>
+                            <p>Office 14, Al Nasserya Driving Complex, 2 St, Sharjah, UAE</p>
+                        </div>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-phone"></i>
+                        </div>
+                        <div class="info-content">
+                            <h3 data-en="Call Us" data-ar="اتصل بنا">Call Us</h3>
+                            <p><a href="tel:+971509393599">+971 50 939 3599</a></p>
+                        </div>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fab fa-whatsapp"></i>
+                        </div>
+                        <div class="info-content">
+                            <h3 data-en="WhatsApp" data-ar="واتساب">WhatsApp</h3>
+                            <p><a href="https://wa.me/971509393599?text=Hi!%20I'm%20interested%20in%20getting%20my%20driving%20license%20from%20Al%20Qasimia%20Driving%20School.%20Please%20share%20more%20details." target="_blank">+971 50 939 3599</a></p>
+                        </div>
+                    </div>
+
+                    <div class="info-card">
+                        <div class="info-icon">
+                            <i class="fas fa-clock"></i>
+                        </div>
+                        <div class="info-content">
+                            <h3 data-en="Working Hours" data-ar="ساعات العمل">Working Hours</h3>
+                            <ul class="hours-list">
+                                <li><strong data-en="Saturday - Thursday:" data-ar="السبت - الخميس:">Saturday - Thursday:</strong> 8:00 AM – 6:00 PM</li>
+                                <li><strong data-en="Friday:" data-ar="الجمعة:">Friday:</strong> <span data-en="Closed" data-ar="مغلق">Closed</span></li>
+                            </ul>
+                        </div>
+                    </div>
+
+                    <div class="map-container">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3606.4337589447576!2d55.39847!3d25.32784!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjXCsDE5JzQwLjIiTiA1NcKwMjMnNTQuNSJF!5e0!3m2!1sen!2sae!4v1234567890" allowfullscreen="" loading="lazy"></iframe>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="logo-container" style="margin-bottom: 20px;">
+                        <div class="zigzag-icon">
+                            <svg viewBox="0 0 60 40" fill="none">
+                                <path d="M0 8 L15 8 L20 0 L25 8 L30 0 L35 8 L40 0 L45 8 L60 8" stroke="#00C853" stroke-width="3" fill="none"/>
+                                <path d="M0 20 L15 20 L20 12 L25 20 L30 12 L35 20 L40 12 L45 20 L60 20" stroke="#00C853" stroke-width="3" fill="none"/>
+                                <path d="M0 32 L15 32 L20 24 L25 32 L30 24 L35 32 L40 24 L45 32 L60 32" stroke="#00C853" stroke-width="3" fill="none"/>
+                            </svg>
+                        </div>
+                        <div class="logo-text">
+                            <div class="logo-en" data-lang="en">
+                                <span class="logo-name" style="color: white;">AL QASIMIA</span>
+                                <span class="logo-subtitle">DRIVING SCHOOL</span>
+                            </div>
+                            <div class="logo-ar" data-lang="ar" style="display: none;">
+                                <span class="logo-name" style="color: white;">القاسمية</span>
+                                <span class="logo-subtitle">مدرسة لتعليم قيادة السيارات</span>
+                            </div>
+                        </div>
+                    </div>
+                    <p style="color: var(--gray-light); margin-top: 15px;">
+                        <span data-en="Established since 1978. Driving into the future." data-ar="تأسست منذ عام 1978. نقود نحو المستقبل.">
+                            Established since 1978. Driving into the future.
+                        </span>
+                    </p>
+                </div>
+
+                <div class="footer-section">
+                    <h3 data-en="Quick Links" data-ar="روابط سريعة">Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#hero" data-en="Home" data-ar="الرئيسية">Home</a></li>
+                        <li><a href="#courses" data-en="Courses" data-ar="الدورات">Courses</a></li>
+                        <li><a href="#pricing" data-en="Pricing" data-ar="الأسعار">Pricing</a></li>
+                        <li><a href="#why-us" data-en="About Us" data-ar="من نحن">About Us</a></li>
+                        <li><a href="#contact" data-en="Contact" data-ar="اتصل بنا">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3 data-en="Our Courses" data-ar="دوراتنا">Our Courses</h3>
+                    <ul class="footer-links">
+                        <li><a href="#courses" data-en="Beginner Course" data-ar="دورة المبتدئين">Beginner Course</a></li>
+                        <li><a href="#courses" data-en="License Conversion" data-ar="تحويل الرخصة">License Conversion</a></li>
+                        <li><a href="#courses" data-en="UAE Nationals" data-ar="المواطنون الإماراتيون">UAE Nationals</a></li>
+                        <li><a href="#courses" data-en="Refresher Course" data-ar="دورة تنشيطية">Refresher Course</a></li>
+                        <li><a href="#courses" data-en="Motorcycle" data-ar="الدراجات النارية">Motorcycle</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3 data-en="Contact Info" data-ar="معلومات الاتصال">Contact Info</h3>
+                    <ul class="footer-links">
+                        <li><i class="fas fa-phone"></i> +971 50 939 3599</li>
+                        <li><i class="fas fa-map-marker-alt"></i> <span data-en="Office 14, Al Nasserya Complex" data-ar="مكتب 14، مجمع الناصرية">Office 14, Al Nasserya Complex</span></li>
+                        <li><i class="fas fa-map-pin"></i> <span data-en="Sharjah, UAE" data-ar="الشارقة، الإمارات">Sharjah, UAE</span></li>
+                        <li><i class="fas fa-language"></i> <span data-en="Languages: AR, EN, HI, PU, UR" data-ar="اللغات: عربي، إنجليزي، هندي، بنجابي، أردو">Languages: AR, EN, HI, PU, UR</span></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2024 Al Qasimia Driving School. <span data-en="All Rights Reserved." data-ar="جميع الحقوق محفوظة.">All Rights Reserved.</span></p>
+                <p class="footer-tagline" data-en="Sharjah Police Licensed Training Institute" data-ar="معهد تدريب مرخص من شرطة الشارقة">Sharjah Police Licensed Training Institute</p>
+                <p style="font-size: 12px; margin-top: 15px; color: var(--gray-medium);">
+                    <span data-en="Website developed by" data-ar="تم تطوير الموقع بواسطة">Website developed by</span>
+                    <a href="https://kmziaulhuda.vercel.app" target="_blank" style="color: var(--primary-green); font-weight: 600;">K. Md Ziaul Huda</a>
+                </p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== FLOATING WHATSAPP BUTTON ==================== -->
+    <a href="https://wa.me/971509393599?text=Hi!%20I'm%20interested%20in%20getting%20my%20driving%20license%20from%20Al%20Qasimia%20Driving%20School.%20Please%20share%20more%20details." class="whatsapp-float" target="_blank">
+        <span class="whatsapp-tooltip" data-en="Chat with us!" data-ar="تحدث معنا!">Chat with us!</span>
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <!-- ==================== JAVASCRIPT ==================== -->
+    <script>
+        // Mobile Menu Toggle
+        function toggleMobileMenu() {
+            const nav = document.getElementById('mainNav');
+            nav.classList.toggle('active');
+        }
+
+        // Close mobile menu when clicking on a link
+        document.querySelectorAll('.nav-links a').forEach(link => {
+            link.addEventListener('click', () => {
+                document.getElementById('mainNav').classList.remove('active');
+            });
+        });
+
+        // Pricing Tab Switching
+        function switchTab(tab) {
+            // Hide all content
+            document.querySelectorAll('.pricing-content').forEach(content => {
+                content.classList.remove('active');
+            });
+
+            // Remove active from all buttons
+            document.querySelectorAll('.tab-btn').forEach(btn => {
+                btn.classList.remove('active');
+            });
+
+            // Show selected content
+            document.getElementById(tab).classList.add('active');
+
+            // Add active to clicked button
+            event.target.classList.add('active');
+        }
+
+        // Language Switching
+        function switchLanguage(lang) {
+            // Update HTML lang and dir
+            document.documentElement.lang = lang;
+            document.documentElement.dir = lang === 'ar' ? 'rtl' : 'ltr';
+
+            // Switch logo
+            document.querySelectorAll('.logo-en').forEach(el => {
+                el.style.display = lang === 'en' ? 'flex' : 'none';
+            });
+            document.querySelectorAll('.logo-ar').forEach(el => {
+                el.style.display = lang === 'ar' ? 'flex' : 'none';
+            });
+
+            // Update all elements with data-en and data-ar attributes
+            document.querySelectorAll('[data-en][data-ar]').forEach(el => {
+                if (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA') {
+                    el.placeholder = lang === 'en' ? el.dataset.en : el.dataset.ar;
+                } else if (el.tagName === 'OPTION') {
+                    el.textContent = lang === 'en' ? el.dataset.en : el.dataset.ar;
+                } else {
+                    el.textContent = lang === 'en' ? el.dataset.en : el.dataset.ar;
+                }
+            });
+
+            // Update language toggle buttons
+            document.querySelectorAll('.lang-btn').forEach(btn => {
+                btn.classList.remove('active');
+            });
+            event.target.classList.add('active');
+        }
+
+        // Animated Counter
+        function animateCounter(element) {
+            const target = parseInt(element.dataset.count);
+            const duration = 2000;
+            const step = target / (duration / 16);
+            let current = 0;
+
+            const timer = setInterval(() => {
+                current += step;
+                if (current >= target) {
+                    element.textContent = target >= 1000 ? target.toLocaleString() + '+' : target;
+                    clearInterval(timer);
+                } else {
+                    element.textContent = Math.floor(current).toLocaleString();
+                }
+            }, 16);
+        }
+
+        // Intersection Observer for Stats
+        const statsObserver = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    const counters = entry.target.querySelectorAll('.stat-number');
+                    counters.forEach(counter => {
+                        if (!counter.classList.contains('animated')) {
+                            animateCounter(counter);
+                            counter.classList.add('animated');
+                        }
+                    });
+                }
+            });
+        }, { threshold: 0.5 });
+
+        // Observe stats section
+        const statsSection = document.getElementById('stats');
+        if (statsSection) {
+            statsObserver.observe(statsSection);
+        }
+
+        // Form Submission
+        function handleFormSubmit(event) {
+            event.preventDefault();
+
+            // Get form data
+            const formData = new FormData(event.target);
+            const name = formData.get('name');
+            const phone = formData.get('phone');
+            const email = formData.get('email');
+            const course = formData.get('course');
+            const message = formData.get('message');
+
+            // Create WhatsApp message
+            const whatsappMessage = `Hi! My name is ${name}. I'm interested in the ${course} course.\n\nContact: ${phone}\nEmail: ${email}\n\nMessage: ${message || 'Please share more details.'}`;
+            const whatsappURL = `https://wa.me/971509393599?text=${encodeURIComponent(whatsappMessage)}`;
+
+            // Show success message
+            document.getElementById('successMessage').style.display = 'block';
+
+            // Reset form
+            event.target.reset();
+
+            // Open WhatsApp after 1 second
+            setTimeout(() => {
+                window.open(whatsappURL, '_blank');
+                document.getElementById('successMessage').style.display = 'none';
+            }, 1500);
+        }
+
+        // Smooth Scroll
+        document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+            anchor.addEventListener('click', function (e) {
+                e.preventDefault();
+                const target = document.querySelector(this.getAttribute('href'));
+                if (target) {
+                    target.scrollIntoView({
+                        behavior: 'smooth',
+                        block: 'start'
+                    });
+                }
+            });
+        });
+
+        // Lazy Loading Images
+        if ('loading' in HTMLImageElement.prototype) {
+            const images = document.querySelectorAll('img[loading="lazy"]');
+            images.forEach(img => {
+                img.src = img.src;
+            });
+        } else {
+            // Fallback for browsers that don't support lazy loading
+            const script = document.createElement('script');
+            script.src = 'https://cdnjs.cloudflare.com/ajax/libs/lazysizes/5.3.2/lazysizes.min.js';
+            document.body.appendChild(script);
+        }
+    </script>
+</body>
+</html>
